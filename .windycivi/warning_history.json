@@ -70,5 +70,17 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-12-22": {
+    "warning_count": 22019,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "12:00:21 WARNING openstates: No active version for S11, assuming first",
+      "12:00:21 WARNING openstates: No active version for S12, assuming first",
+      "12:00:21 WARNING openstates: No active version for S13, assuming first"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
